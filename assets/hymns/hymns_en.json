@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Amazing Grace",
+    "lyrics": "Amazing grace! How sweet the sound that saved a wretch like me.\nI once was lost, but now am found; was blind, but now I see.",
+    "language": "en"
+  },
+  {
+    "id": 2,
+    "title": "Holy, Holy, Holy",
+    "lyrics": "Holy, holy, holy! Lord God Almighty!\nEarly in the morning our song shall rise to Thee.",
+    "language": "en"
+  },
+  {
+    "id": 3,
+    "title": "How Great Thou Art",
+    "lyrics": "O Lord my God, when I in awesome wonder consider all the works Thy hands have made...",
+    "language": "en"
+  },
+  {
+    "id": 4,
+    "title": "Be Thou My Vision",
+    "lyrics": "Be Thou my vision, O Lord of my heart; naught be all else to me, save that Thou art.",
+    "language": "en"
+  },
+  {
+    "id": 5,
+    "title": "Rock of Ages",
+    "lyrics": "Rock of Ages, cleft for me, let me hide myself in Thee.",
+    "language": "en"
+  },
+  {
+    "id": 6,
+    "title": "When I Survey the Wondrous Cross",
+    "lyrics": "When I survey the wondrous cross on which the Prince of glory died...",
+    "language": "en"
+  },
+  {
+    "id": 7,
+    "title": "All Hail the Power of Jesus’ Name",
+    "lyrics": "All hail the power of Jesus' name! Let angels prostrate fall;",
+    "language": "en"
+  },
+  {
+    "id": 8,
+    "title": "Blessed Assurance",
+    "lyrics": "Blessed assurance, Jesus is mine! Oh, what a foretaste of glory divine!",
+    "language": "en"
+  },
+  {
+    "id": 9,
+    "title": "Jesus Paid It All",
+    "lyrics": "I hear the Savior say, Thy strength indeed is small...",
+    "language": "en"
+  },
+  {
+    "id": 10,
+    "title": "The Old Rugged Cross",
+    "lyrics": "On a hill far away stood an old rugged cross, the emblem of suffering and shame.",
+    "language": "en"
+  }
+]
